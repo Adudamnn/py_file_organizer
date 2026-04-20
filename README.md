@@ -1,10 +1,10 @@
-# 📁 File Organizer (Python)
+# File Organizer 
 
 A simple and efficient Python project that automatically organizes files into folders based on their file types. This helps keep your system clean, structured, and easy to navigate.
 
 ---
 
-## 🚀 Features
+##  Features
 
 * Automatically sorts files by type (e.g., Images, Documents, Videos)
 * Creates folders if they don’t already exist
@@ -13,7 +13,7 @@ A simple and efficient Python project that automatically organizes files into fo
 
 ---
 
-## 🛠️ Tech Stack
+##  Technical utilities used:
 
 * Python 3
 * OS module (for file handling)
@@ -21,9 +21,9 @@ A simple and efficient Python project that automatically organizes files into fo
 
 ---
 
-## 📂 How It Works
+## Working
 
-The script scans a specified directory and:
+The script scans a specified directory :
 
 1. Identifies file types based on extensions
 2. Creates categorized folders (if not present)
@@ -31,7 +31,7 @@ The script scans a specified directory and:
 
 ---
 
-## ▶️ How to Run
+##  Run:
 
 1. Clone this repository:
 
@@ -53,16 +53,15 @@ The script scans a specified directory and:
 
 ---
 
-## 📌 Example Categories
+##  Example Categories
 
 * Images → `.jpg`, `.png`, `.jpeg`
 * Documents → `.pdf`, `.docx`, `.txt`
 * Videos → `.mp4`, `.mkv`
-* Others → Miscellaneous files
 
 ---
 
-## 📈 Future Improvements
+##  Future Improvements
 
 * Add GUI for better user interaction
 * Allow custom folder categories
@@ -71,19 +70,7 @@ The script scans a specified directory and:
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork this repository and submit a pull request.
-
----
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
-
----
-
 ## 👩‍💻 Author
 
-Your Name
+Adishree Shirodkar
 [GitHub Profile](https://github.com/your-username)
